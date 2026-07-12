@@ -64,7 +64,7 @@ The dataset contains:
 
 # 📷 Dashboard Preview
 
-<img width="1600" height="900" alt="Organization Dashboard" src="https://github.com/user-attachments/assets/80b1b91e-3723-480e-8ac2-9955cd7a473d" />
+<img width="1000" height="500" alt="Organization Dashboard" src="https://github.com/user-attachments/assets/80b1b91e-3723-480e-8ac2-9955cd7a473d" />
 
 
 ---
